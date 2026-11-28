@@ -100,7 +100,7 @@ public class Main {
         double[][] stuGrade = new double[5][3];
         for (int i = 0; i < 5; i++) {
             for (int j = 0; j < 3; j++) {
-                System.out.println("Enter Grade:");
+                System.out.println("Enter Grade For " + name[i] + " In Subject " + (j + 1) + ":");
                 stuGrade[i][j] = scan.nextDouble();
                 while (stuGrade[i][j] < 0 || stuGrade[i][j] > 100) {
                     System.out.println("Invalid grade. Enter again:");
